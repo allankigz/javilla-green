@@ -1,0 +1,72 @@
+h1{
+    text-align: center;
+    color: crimson;
+    text-decoration: underline;
+    font-size: xx-large;
+}
+#shipping{
+    font-style: italic;
+}
+#ipsum{
+    font-weight: bolder;
+    font-variant: small-caps;
+    text-align: justify;
+}
+.one{
+    margin-left:3%;
+}
+#benefits{
+    background-color: rgb(106, 106, 223);
+    margin: 5%;
+    padding: 2%;
+    border-radius: 1.5%;
+}
+#benefits button{
+    background-color: chartreuse;
+    color: black;
+    
+}
+#benefits :hover {
+    background-color: chocolate;
+    }
+#vip{
+    display: flex;
+    gap: 10px;
+    
+}
+img{
+    width: 350px;
+    height: 250px;
+}
+
+#vip :hover{
+background-color: aqua;
+border: 0cap;
+}
+#home button{
+width: 10%;
+margin: 4%;
+font-size: larger;
+border: none;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aquamarine;
+    padding: 10px 20px;
+}
+.logo{
+    color: #bb2424;
+    font-size: 24px;
+    font-weight:bold ;    
+}   
+.nav-links a{
+    display: flex;
+    list-style: none;
+    margin: 0%;
+    padding: 0%;
+}
+.nav-links li{
+    margin-left: 20px;
+}

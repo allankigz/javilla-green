@@ -1,0 +1,21 @@
+h1{
+
+    color: rgb(179, 231, 37);
+    text-align: center;
+    background-color: rgb(235, 220, 13);
+    
+}
+img{
+width: 400px;
+height: 400px;
+
+
+
+
+
+}
+h1:hover{
+
+    background-color: rgb(177, 36, 64);
+
+}
